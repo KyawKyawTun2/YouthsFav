@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Members</title>
+    <style>   
+
+body {
+    background-color: #ffffff;
+    padding-top: 50px;
+}
+
+.team-section {
+    text-align: center;
+    position: relative;
+    padding-bottom: 50px;
+}
+
+.main-title {
+    color: #2c3e50;
+    font-size:50px;
+    margin-bottom: 80px;
+    font-weight: 400;
+}
+.yellow-stripe {
+    position: absolute;
+    top: 180px;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    z-index: 1;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-card {
+    flex: 1;
+    max-width: 300px;
+}
+.team-card:nth-child(2){transform: translateY(80px);}
+.team-card:nth-child(3){transform: translateY(120px);}
+.team-card:nth-child(4){transform: translateY(120px);}
+.team-card:nth-child(5){transform: translateY(80px);}
+.image-wrapper {
+    margin-bottom: 20px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: auto; 
+    transition: 0.3s;
+    border-radius: 50px;
+}
+
+.member-name {
+    font-size: 1rem;
+    color: #444;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.roll-no {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+
+.roll-no::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: #fdd835;
+    margin: 10px auto;
+}
+
+
+    </style>
+</head>
+<body>
+
+    <section class="team-section">
+        <h1 class="main-title">Our group members</h1>
+        
+        <div class="yellow-stripe"></div>
+
+        <div class="team-container">
+            <div class="team-card">
+                <div class="image-wrapper">
+                    <img src="image/phyo.jpg">
+                </div>
+                <h3 class="member-name">Inzali Phyo</h3>
+                <p class="roll-no">UCSTT(25-26)-023</p>
+            </div>
+
+            <div class="team-card">
+                <div class="image-wrapper">
+                    <img src="image/yu.jpg">
+                </div>
+                <h3 class="member-name">Thin Thin Yu Hlaing</h3>
+                <p class="roll-no">UCSTT(25-26)-029</p>
+            </div>
+
+            <div class="team-card">
+                <div class="image-wrapper">
+                    <img src="image/yu.jpg">
+                </div>
+                <h3 class="member-name">Kyaw Kyaw Tun</h3>
+                <p class="roll-no">UCSTT(25-26)-0</p>
+                </div>
+
+                <div class="team-card">
+                <div class="image-wrapper">
+                    <img src="image/phyo.jpg">
+                </div>
+                <h3 class="member-name">Kaung Htet Lin</h3>
+                <p class="roll-no">UCSTT(25-26)-0</p>
+                </div>
+                <div class="team-card">
+                <div class="image-wrapper">
+                    <img src="image/yadanar.jpg">
+                </div>
+                <h3 class="member-name">Khin Yadanar Aung</h3>
+                <p class="roll-no">UCSTT(25-26)-053</p>
+                </div>
+
+                <div class="team-card">
+                <div class="image-wrapper">
+                    <img src="image/hnin.jpg">
+                </div>
+                <h3 class="member-name">Hnin Nandar Aye</h3>
+                <p class="roll-no">UCSTT(25-26)-062</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

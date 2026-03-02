@@ -1,0 +1,41 @@
+ body{
+                background-image: url(images/kitchen2.jpg); 
+                 background-size: cover; 
+                 background-repeat: no-repeat; 
+                 background-position: center; 
+                 background-attachment: scroll; 
+                 width: 100%; 
+                 height: 100%;
+                }
+            .pic{
+                border-radius: 12px; 
+                position: relative; 
+                left: 250px; 
+                display: inline;
+            }
+            .Backcolor{background-color: rgba(60, 58, 58, 0.663);}
+            .container{
+                display: flex; 
+                align-items: center; 
+                gap: 40px;}
+            .textbox{
+                width: 400px; 
+                padding: 100px; 
+                background-color: rgba(58, 59, 59, 0.597); 
+                border-radius: 15px; 
+                position: relative; 
+                left: 250px;
+                vertical-align: top; color: white;
+            }
+            .div1{
+                width: 940px; 
+                height: auto; 
+                background-color: rgba(198, 210, 188, 0.826); 
+                padding: 5px; 
+                position: relative; 
+                left: 250px; top: 50px; 
+                border-radius: 12px;
+            }
+         h1{
+            text-align: center;
+         }

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="Stylesheet" href="external.css">
+<meta charset="UTF-8">
+<title>Create Account</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background-image: url(images/loginback.jpg);
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;}
+.container{
+    width: 350px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: none;border: none;
+background-color:#6b3e2e;}
+#acc{
+    text-align:center;
+    margin-bottom:25px;
+    color:white;}
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border: 1px solid rgba(0, 0, 0, 0.2); background-color: rgba(255, 255, 255, 0.7);}
+
+input:focus{
+    border-color:#4a7c6f; }
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:#4a7c6f; /* teal color */
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;}
+button:hover{background:#355f55;}
+</style>
+</head>
+
+<body>
+<div id="fixed">
+        <header class="title"><h2>Youth's Favourite food cooking recipes</h2>
+        <div class="links">
+</header>
+        <nav>
+            <ul>
+                <li><a href="index.html" style="text-decoration: none;" id="Home">Home</a></li>
+                <li><a href="recipies.html" style="text-decoration: none;" id="Ing">Recipes</a></li>
+                <li><a href="About.html" style="text-decoration: none;" id="About">About</a></li>
+                <li><a href="Contectmm.html" style="text-decoration: none;" id="Contect">Contact Us</a></li>
+            </ul>
+        </nav>
+        </div>
+<div class="container">
+    <h2 id="acc">Create Account</h2>
+
+    <input type="text" placeholder="Username">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <input type="password" placeholder="Confirm Password">
+    <button>Sign Up</button>
+    <p>Already have an account?
+        <a href="Login.html">Login</a>
+    </p>
+</div>
+<footer>Copyright &copy; 2026 UCSTT First Year group-5</footer>
+</body>
+</html>

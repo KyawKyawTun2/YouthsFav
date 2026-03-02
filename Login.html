@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="Stylesheet" href="external.css">
+    <title>Login Page</title>
+    <style>body{background-image: url(images/loginback.jpg);
+    background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; }
+
+        .login-box{
+            background:linear-gradient(135ed,#6a11cd,#2575fc);
+            padding: 30px;
+            width: 300px;
+            border-radius: 10px;
+            background-color:#6b3e2e;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            color: white;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            
+        } 
+
+        #wel{
+            margin-bottom: 20px;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+            background-color: #1cc88a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #17a673;}
+
+.next{margin-top: 15px; font-size: 14px; text-align: left; color: black;}
+.next a{color: blue; text-decoration: underline; font-weight: bold;cursor: pointer; }
+    .next a:hover{ color: #ffffff; text-decoration: underline; }
+    .next a:active{color: #4e73df;}
+    .next a:focus{color: #4cc9f0;}
+    </style>
+</head>
+<body>
+    <div id="fixed">
+        <header class="title"><h2>Youth's Favourite food cooking recipes</h2>
+        <div class="links">
+</header>
+        <nav>
+            <ul>
+                <li><a href="index.html" style="text-decoration: none;" id="Home">Home</a></li>
+                <li><a href="recipies.html" style="text-decoration: none;" id="Ing">Recipes</a></li>
+                <li><a href="About.html" style="text-decoration: none;" id="About">About</a></li>
+                <li><a href="Contect.html" style="text-decoration: none;" id="Contect">Contact Us</a></li>
+            </ul>
+        </nav>
+        </div>
+    <div class="login-box">
+        <h2 id="wel">Welcome Back</h2>
+
+        <form>
+            <input type="text" placeholder="Username" >
+            <input type="password" placeholder="password">
+            <button type="submit">Login</button><br>
+                <p class="next">Are you new here?
+            <a href="Signup.html">signup</a></p> 
+        </form>
+    </div>
+    <footer>Copyright &copy; 2026 UCSTT First Year group-5</footer>
+</body>
+</html>
